@@ -28,5 +28,8 @@ The Flask backend retrieves random recipes from TheMealDB API, filters the resul
 
 ## Hosted Frontend
 
-```text
-https://your-frontend-url.onrender.com
+Frontend:
+https://d1d95i88bjijs4.cloudfront.net
+
+Backend:
+https://dinner-ideas-backend.onrender.com
